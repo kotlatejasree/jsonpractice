@@ -1,0 +1,93 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Tejasree",
+      "age": 20
+    },
+    {
+      "id": "ylFbvRZOd-A",
+      "name": "John",
+      "age": 22
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Gaming Laptop",
+      "price": 90000,
+      "stock": 8
+    },
+    {
+      "id": "2",
+      "name": "Mouse",
+      "price": 700,
+      "stock": 50
+    },
+    {
+      "id": "3",
+      "name": "Keyboard",
+      "price": 1200,
+      "stock": 30
+    },
+    {
+      "id": "4",
+      "name": "Monitor",
+      "price": 15000,
+      "stock": 15
+    },
+    {
+      "id": "5",
+      "name": "Headphones",
+      "price": 2500,
+      "stock": 20
+    },
+    {
+      "id": "6",
+      "name": "Speaker",
+      "price": 3500,
+      "stock": 18
+    },
+    {
+      "id": "7",
+      "name": "Tablet",
+      "price": 22000,
+      "stock": 12
+    },
+    {
+      "id": "8",
+      "name": "Printer",
+      "price": 9000,
+      "stock": 8
+    },
+    {
+      "id": "9",
+      "name": "Webcam",
+      "price": 1800,
+      "stock": 25
+    },
+    {
+      "id": "bkGYXM0z_kc",
+      "name": "GamingS Laptop",
+      "price": 70000,
+      "stock": 0
+    }
+  ],
+ 
+
+
+
+
+"employees": [
+    { "id": 1, "name": "Amit", "department": "HR", "salary": 35000 },
+    { "id": 2, "name": "Neha", "department": "IT", "salary": 55000 },
+    { "id": 3, "name": "Rakesh", "department": "Finance", "salary": 48000 },
+    { "id": 4, "name": "Pooja", "department": "Sales", "salary": 40000 },
+    { "id": 5, "name": "Suresh", "department": "IT", "salary": 60000 },
+    { "id": 6, "name": "Anjali", "department": "Marketing", "salary": 45000 },
+    { "id": 7, "name": "Vijay", "department": "Support", "salary": 32000 },
+    { "id": 8, "name": "Kavya", "department": "HR", "salary": 37000 },
+    { "id": 9, "name": "Nikhil", "department": "Finance", "salary": 50000 },
+    { "id": 10, "name": "Harsha", "department": "IT", "salary": 62000 }
+  ]
+}
